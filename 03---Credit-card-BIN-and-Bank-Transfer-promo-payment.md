@@ -21,19 +21,13 @@ Please follow below step to make coupon discount configuration:
 5. Go to **Admin - System - Users - User Group** and Edit the **Top Administrator group**. Check all boxes, and save.
 6. Go to **Admin - Extension - Order Totals - PayCharge**, click **Install**. After the installation done, you can click **Edit**.
 
-   Please refer to below picture for the next steps :
+   - Please fill value of Status field with `Enabled`.
+   - On Rules column, please choose `Snap BIN Filter`.
+   - On Charge/Discount column, you can fill it with percentage of discount as per your desired (example : -20).
+   - On Description column, you can fill it with discount description that will be seen by your customer.
+   - After that, please click **Save**.
 
    ![snap-OC5](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-open5.png)
-
-7. Please fill value of Status field with `Enabled`.
-8. On Rules column, please choose `Snap BIN Filter`.
-9. On Charge/Discount column, you can fill it with percentage of discount as per your desired (example : -20).
-10. On Description column, you can fill it with discount description that will be seen by your customer.
-11. After that, please click **Save**.
-
-
-
-
 
 ##### What is CC BIN Number?
 CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
