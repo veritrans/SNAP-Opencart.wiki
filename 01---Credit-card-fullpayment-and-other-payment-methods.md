@@ -19,7 +19,7 @@
         - Select **Environment**. Sandbox is for testing transaction and Production is for real transaction
         - Fill **Client and Server key**. You can find this credential on Veritrans MAP Dashboard.
 
-        ![OC Settings](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-open1.png)
+       ![OC Settings](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-open1.png)
 
 ### Veritrans MAP Configuration
 
