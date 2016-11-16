@@ -14,7 +14,7 @@
 
 Please follow below step to make coupon discount configuration:
 
-1. [Download](http://www.opencart.com/index.php?route=extension/extension/info&extension_id=5040) this 3rd party plugin (not developed by Veritrans, credit to fabiom7).
+1. [Download](http://www.opencart.com/index.php?route=extension/extension/info&extension_id=5040) this 3rd party plugin (not developed by Midtrans, credit to fabiom7).
 2. Unzip the downloaded package.
 3. Go to **Admin - Extensions - Extension Installer**, and click **Upload** button, after that please Select: `upload.ocmod.zip`.
 4. Go to **Admin - Extensions - Modifications** and Click **Refresh** button.
