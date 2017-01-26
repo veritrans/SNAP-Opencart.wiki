@@ -15,8 +15,8 @@
 4.	Go to **Extension - Payments** menu in OpenCart admin page.
 5.	Find and install Midtrans module to activate plugin.
 6.	In Midtrans module, click **Edit** to enter plugin page.<br>
-        - Fill **Title** with text button that you want to display to customer
-        - Select **Environment**. Sandbox is for testing transaction and Production is for real transaction
+        - Fill **Title** with text button that you want to display to customer.<br>
+        - Select **Environment**. Sandbox is for testing transaction and Production is for real transaction.<br>
         - Fill **Client and Server key**. You can find this credential on Midtrans MAP Dashboard.
 
        ![OC Settings](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-open1.png)
