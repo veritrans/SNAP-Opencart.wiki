@@ -14,7 +14,7 @@
 3.	Copy the **admin, catalog** and **system** folders to your OpenCart's root folder, and merge it.
 4.	Go to **Extension - Payments** menu in OpenCart admin page.
 5.	Find and install Midtrans module to activate plugin.
-6.	In Midtrans module, click **Edit** to enter plugin page.
+6.	In Midtrans module, click **Edit** to enter plugin page.<br>
         - Fill **Title** with text button that you want to display to customer
         - Select **Environment**. Sandbox is for testing transaction and Production is for real transaction
         - Fill **Client and Server key**. You can find this credential on Midtrans MAP Dashboard.
